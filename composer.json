@@ -1,0 +1,13 @@
+{
+    "name": "lenovo/phpcruds",
+    "description": "A simple PHP CRUD project",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Phpcruds\\": "src/"
+        }
+    },
+    "require": {
+        "phpoffice/phpspreadsheet": "^5.1",
+        "spipu/html2pdf": "^5.3"
+    }
+}
